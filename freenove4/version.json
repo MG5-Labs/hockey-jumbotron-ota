@@ -1,8 +1,8 @@
 {
-  "version": "1.2.0",
+  "version": "1.2.2",
   "date": "7 décembre 2026",
-  "notes": "Mise à jour par le Wi-Fi · Affichage plus rapide : l'écran reçoit les images deux fois plus vite (80 MHz)",
-  "file": "firmware-1.2.0.bin",
-  "size": 1634048,
-  "md5": "753abb10a340f0c4992e887b5b64bdfe"
+  "notes": "Écran principal : la mention devient « Mise à jour vX.Y.Z disponible »",
+  "file": "firmware-1.2.2.bin",
+  "size": 1634160,
+  "md5": "ad6ad56f09ca2b193371a60821186966"
 }
