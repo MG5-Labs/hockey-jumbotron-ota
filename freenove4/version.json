@@ -1,8 +1,8 @@
 {
-  "version": "1.4.0",
-  "date": "7 décembre 2026",
-  "notes": "Son pour les buts de l'équipe adverse (Réglages › Son › But adverse) · Lumière au dos de l'appareil pendant l'animation BUT!",
-  "file": "firmware-1.4.0.bin",
-  "size": 1638480,
-  "md5": "3886dde90dba2546a904c3abeb5ad36c"
+  "version": "1.5.0",
+  "date": "8 décembre 2026",
+  "notes": "Pénalités dans les détails du match (toucher le centre de l'écran principal, ou un résultat du calendrier) · Nombre de joueurs",
+  "file": "firmware-1.5.0.bin",
+  "size": 1651504,
+  "md5": "0b38be9a6d917a092806bb399069a5f1"
 }
