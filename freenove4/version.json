@@ -1,8 +1,8 @@
 {
-  "version": "1.3.0",
+  "version": "1.4.0",
   "date": "7 décembre 2026",
-  "notes": "Animation BUT! beaucoup plus fluide · Recherche de mise à jour une fois par jour (au lieu de deux)",
-  "file": "firmware-1.3.0.bin",
-  "size": 1634512,
-  "md5": "3c6338a377affd12d1ec25eb8da8c513"
+  "notes": "Son pour les buts de l'équipe adverse (Réglages › Son › But adverse) · Lumière au dos de l'appareil pendant l'animation BUT!",
+  "file": "firmware-1.4.0.bin",
+  "size": 1638480,
+  "md5": "3886dde90dba2546a904c3abeb5ad36c"
 }
