@@ -1,8 +1,8 @@
 {
-  "version": "1.6.0",
+  "version": "1.6.1",
   "date": "8 décembre 2026",
-  "notes": "Avantage numérique écrit en toutes lettres · Nombre de joueurs en notation « 5v3 », affiché seulement quand ce n'est pas le 5 contre 4 habituel ; « 4v4 » à côté de EN DIRECT · Filet désert",
-  "file": "firmware-1.6.0.bin",
-  "size": 1653280,
-  "md5": "91659b03ab5c1f187be587c7b7fd437f"
+  "notes": "Détails du match",
+  "file": "firmware-1.6.1.bin",
+  "size": 1653568,
+  "md5": "312e60163b9a22032a44a374c50b89f7"
 }
