@@ -1,7 +1,7 @@
 {
   "version": "1.5.0",
   "date": "8 décembre 2026",
-  "notes": "Pénalités dans les détails du match (toucher le centre de l'écran principal, ou un résultat du calendrier) · Nombre de joueurs",
+  "notes": "Pénalités dans les détails du match (joueur, infraction, durée) · Nombre de joueurs : « 5 c. 3 » sous l'avantage numérique, pastille « 4 c. 4 »",
   "file": "firmware-1.5.0.bin",
   "size": 1651504,
   "md5": "0b38be9a6d917a092806bb399069a5f1"
