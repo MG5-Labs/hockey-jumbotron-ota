@@ -1,8 +1,8 @@
 {
-  "version": "1.5.0",
+  "version": "1.6.0",
   "date": "8 décembre 2026",
-  "notes": "Pénalités dans les détails du match (joueur, infraction, durée) · Nombre de joueurs : « 5 c. 3 » sous l'avantage numérique, pastille « 4 c. 4 »",
-  "file": "firmware-1.5.0.bin",
-  "size": 1651504,
-  "md5": "0b38be9a6d917a092806bb399069a5f1"
+  "notes": "Avantage numérique écrit en toutes lettres · Nombre de joueurs en notation « 5v3 », affiché seulement quand ce n'est pas le 5 contre 4 habituel ; « 4v4 » à côté de EN DIRECT · Filet désert",
+  "file": "firmware-1.6.0.bin",
+  "size": 1653280,
+  "md5": "91659b03ab5c1f187be587c7b7fd437f"
 }
