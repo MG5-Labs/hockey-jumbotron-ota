@@ -1,8 +1,8 @@
 {
-  "version": "1.7.1",
-  "date": "10 décembre 2026",
-  "notes": "Météo sous l'horloge (ville dans Réglages, Affichage) · L'écran reste sur l'avant-match · Choix texte ou logo pour la ligue · Écrans sans logos uniformes · Bandeau au ralenti la nuit",
-  "file": "firmware-1.7.1.bin",
+  "version": "1.7.2",
+  "date": "11 décembre 2026",
+  "notes": "LAH",
+  "file": "firmware-1.7.2.bin",
   "size": 1666992,
-  "md5": "c90695edb804291c13b4b158a9e3d571"
+  "md5": "37bcbb3bb5b72c52e879399f67683514"
 }
