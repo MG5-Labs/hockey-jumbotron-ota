@@ -1,8 +1,8 @@
 {
-  "version": "1.7.2",
+  "version": "1.7.3",
   "date": "11 décembre 2026",
-  "notes": "LAH",
-  "file": "firmware-1.7.2.bin",
-  "size": 1666992,
-  "md5": "37bcbb3bb5b72c52e879399f67683514"
+  "notes": "LAH : l'entracte est aussi reconnu dans le calendrier · LHJMQ : un match gagné par forfait est affiché comme terminé (avant : « AVANT-MATCH »)",
+  "file": "firmware-1.7.3.bin",
+  "size": 1667056,
+  "md5": "9f68f56ce12c8651e26e8ebe8f38082c"
 }
