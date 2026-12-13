@@ -1,8 +1,8 @@
 {
-  "version": "1.7.3",
-  "date": "11 décembre 2026",
-  "notes": "LAH : l'entracte est aussi reconnu dans le calendrier · LHJMQ : un match gagné par forfait est affiché comme terminé (avant : « AVANT-MATCH »)",
-  "file": "firmware-1.7.3.bin",
-  "size": 1667056,
-  "md5": "9f68f56ce12c8651e26e8ebe8f38082c"
+  "version": "1.8.0",
+  "date": "13 décembre 2026",
+  "notes": "Sans match en cours, l'heure et la météo restent à l'écran. Un match plus tard dans la journée s'affiche dans le panneau de droite (« AUJOURD'HUI », heure du match, temps qui reste) ; le plein écran d'avant-match n'arrive que 30 minutes avant le début (ou quand la ligue l'annonce) · Match…",
+  "file": "firmware-1.8.0.bin",
+  "size": 1671264,
+  "md5": "ab064eb69b7cdaac96a92a6ca2fe5866"
 }
