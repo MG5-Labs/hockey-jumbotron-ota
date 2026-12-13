@@ -1,8 +1,8 @@
 {
-  "version": "1.8.1",
+  "version": "1.8.2",
   "date": "13 décembre 2026",
-  "notes": "Sans match, le panneau de droite montre l'équipe et ses trois prochains matchs, en plus grand (le match de ce soir en premier, avec le temps qui reste). Le dernier résultat n'y est plus · Classement",
-  "file": "firmware-1.8.1.bin",
-  "size": 1672064,
-  "md5": "7059d2d55076e4b3b707d8f8e7e1c758"
+  "notes": "Panneau de droite (sans match)",
+  "file": "firmware-1.8.2.bin",
+  "size": 1671232,
+  "md5": "519972c1affd245470ec8f93640bfacb"
 }
