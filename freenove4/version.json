@@ -1,8 +1,8 @@
 {
-  "version": "1.8.2",
-  "date": "13 décembre 2026",
-  "notes": "Panneau de droite (sans match)",
-  "file": "firmware-1.8.2.bin",
+  "version": "1.8.3",
+  "date": "15 décembre 2026",
+  "notes": "Le calendrier s'ouvre en vue Mois par défaut (au lieu de Liste). Un appareil déjà configuré garde son choix (Réglages › Affichage › Calendrier)",
+  "file": "firmware-1.8.3.bin",
   "size": 1671232,
-  "md5": "519972c1affd245470ec8f93640bfacb"
+  "md5": "71b222d228b6bea7fd5eafb6cf284ebb"
 }
